@@ -1,3 +1,5 @@
-*.tex linguist-documentation
-*.bib linguist-documentation
-*.bst linguist-documentation
+*.tex linguist-documentation=true
+*.bib linguist-documentation=true
+*.bst linguist-documentation=true
+*.sty linguist-documentation=true
+*.cls linguist-documentation=true
